@@ -6,7 +6,11 @@ export default {
     
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily:{
+        nunito: ['"Nunito Sans"', 'sans-serif'],
+      }
+    },
   },
   plugins: [],
 }

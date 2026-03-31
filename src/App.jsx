@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import Home from './pagtes/Home'
+import Home from './pages/Home'
 import AppLayout from './UI/AppLayout'
 
 function App() {

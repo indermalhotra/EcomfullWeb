@@ -1,10 +1,10 @@
 import { Outlet } from "react-router-dom";
-import TopNav from "./TopNav";
+import MainNavigation from "./navigation/MainNavigation";
 
 function AppLayout() {
     return (
         <div className="w-full">
-            <TopNav/>
+            <MainNavigation/>
             <Outlet/>
         </div>
     )
